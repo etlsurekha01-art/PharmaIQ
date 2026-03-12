@@ -1,0 +1,18 @@
+nohup: ignoring input
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://172.31.6.182:8501
+  External URL: http://15.206.194.155:8501
+
+/home/labuser/PharmaIQ/venv/lib/python3.10/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'schema_extra' has been renamed to 'json_schema_extra'
+  warnings.warn(message, UserWarning)
+/home/labuser/PharmaIQ/venv/lib/python3.10/site-packages/pydantic/main.py:464: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `list[ActionPlanItem]` - serialized value may not be as expected [field_name='action_plan', input_value={'actions': [{'type': 're...pct_increase': 220.0}}]}, input_type=dict])
+  return self.__pydantic_serializer__.to_python(
+  Stopping...
